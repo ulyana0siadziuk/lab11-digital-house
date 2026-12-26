@@ -1,0 +1,52 @@
+.wrap {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid #d7e0db;
+}
+
+.heading {
+  margin: 0 0 0.75rem;
+  font-size: 1.05rem;
+  color: #102018;
+}
+
+.empty {
+  margin: 0 0 0.75rem;
+  color: #2f3d36;
+}
+
+.list {
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.item {
+  padding: 0.65rem 0.75rem;
+  background: #f3f6f4;
+  border-radius: 8px;
+}
+
+.author {
+  margin: 0 0 0.25rem;
+  font-weight: 700;
+  color: #0a3d62;
+}
+
+.text {
+  margin: 0;
+  color: #102018;
+  line-height: 1.4;
+}
+
+.form {
+  margin-top: 0.5rem;
+}
+
+.error {
+  color: #9b1c1c;
+  margin: 0 0 0.5rem;
+}

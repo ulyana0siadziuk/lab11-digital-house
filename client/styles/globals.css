@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+  color: #102018;
+  background: #f3f6f4;
+}
+
+/* Контраст текста подвала: #4a5750 на #f3f6f4 = 6.97:1 (WCAG AA, нужно 4.5:1) */
+.footer-muted {
+  color: #4a5750;
+}
+
+/* Видимый фокус для клавиатурной навигации (WCAG 2.4.7) */
+:focus-visible {
+  outline: 3px solid #0b5ed7;
+  outline-offset: 2px;
+}
+
+a:focus-visible,
+button:focus-visible,
+.btn:focus-visible,
+.nav-link:focus-visible {
+  outline: 3px solid #0b5ed7;
+  outline-offset: 2px;
+}
